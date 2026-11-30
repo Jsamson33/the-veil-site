@@ -2,7 +2,7 @@
 
 Instructions pour les agents et développeurs travaillant sur ce dépôt.
 
-## Production
+## Déploiement
 
 - **Cible de production unique : Firebase Hosting.**
   - Projet Firebase : `the-veil-bc9cb`
@@ -11,13 +11,7 @@ Instructions pour les agents et développeurs travaillant sur ce dépôt.
 - Déploiement manuel : `npx firebase-tools deploy`
 - Déploiement automatique : workflow `.github/workflows/firebase-hosting-merge.yml` à chaque push sur `main`.
 - Prévisualisation : workflow `.github/workflows/firebase-hosting-pull-request.yml` sur les PR.
-
-## GitHub Pages
-
-- **GitHub Pages n'est PAS utilisé pour le site de production.** La prod passe exclusivement par Firebase.
-- Le workflow `.github/workflows/deploy.yml` est conservé volontairement pour un éventuel usage futur, sans lien avec la prod du site.
-- Ne pas supprimer ni désactiver ce workflow sans validation explicite.
-- Un échec du workflow GitHub Pages (ex. Pages non activé dans les réglages du repo) **n'est pas un incident de production**. La prod Firebase n'est pas affectée.
+- GitHub Pages n'est pas utilisé (workflow supprimé).
 
 ## Stack
 
