@@ -16,10 +16,10 @@
 
 <header class="site-header">
 	<div class="header-container">
-		<a href="#hero" class="brand-link" aria-label="Retour à l'accueil de The Veil">
+		<a href="#hero" class="brand-link" aria-label="Retour à l'accueil de Etherith">
 			<BrandSigil />
 			<div class="brand-text">
-				<span class="brand-name">THE VEIL</span>
+				<span class="brand-name">ETHERITH</span>
 				<span class="brand-tag">ASTRAL IDLE</span>
 			</div>
 		</a>

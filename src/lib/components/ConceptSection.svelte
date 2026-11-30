@@ -4,7 +4,7 @@
 			<span class="section-kicker">L'Hypnose du Vortex</span>
 			<h2 class="section-title">UN DESIGN ZEN & ALCHIMIQUE</h2>
 			<p class="section-subtitle">
-				The Veil ne révèle pas tout. Derrière une esthétique épurée se cachent des systèmes profonds,
+				Etherith ne révèle pas tout. Derrière une esthétique épurée se cachent des systèmes profonds,
 				à découvrir au fil de votre ascension.
 			</p>
 		</div>

@@ -454,7 +454,7 @@
 				id="astral-canvas"
 				width="560"
 				height="560"
-				aria-label="Simulation interactive du Cercle Astral de The Veil"
+				aria-label="Simulation interactive du Cercle Astral de Etherith"
 			></canvas>
 			<div class="canvas-overlay-tip" id="canvas-tip">
 				<span>Touchez le Cercle pour émettre une Onde de Répulsion</span>
