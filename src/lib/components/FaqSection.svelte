@@ -3,7 +3,7 @@
 		{
 			question: 'Sur quelle plateforme le jeu est-il disponible ?',
 			answer:
-				"<strong>The Veil: Astral Idle</strong> est conçu avec Flutter pour <strong>Android</strong>. L'APK est disponible via ce site, et une arrivée sur le Store se prépare."
+				"<strong>Etherith: Astral Idle</strong> est conçu avec Flutter pour <strong>Android</strong>. L'APK est disponible via ce site, et une arrivée sur le Store se prépare."
 		},
 		{
 			question: 'Le jeu nécessite-t-il une connexion internet permanente ?',
@@ -13,7 +13,7 @@
 		{
 			question: 'Quelle est la différence avec les autres Tower Defense ou Idle Games ?',
 			answer:
-				'The Veil privilégie le calme, la contemplation et la précision plutôt que le chaos visuel. Le reste, vous le découvrirez en jouant.'
+				'Etherith privilégie le calme, la contemplation et la précision plutôt que le chaos visuel. Le reste, vous le découvrirez en jouant.'
 		},
 		{
 			question: 'Comment fonctionnent les Strates du Voile ?',

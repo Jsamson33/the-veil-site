@@ -7,7 +7,7 @@
 		<div class="footer-brand">
 			<BrandSigil small />
 			<div>
-				<span class="footer-title">THE VEIL : ASTRAL IDLE</span>
+				<span class="footer-title">ETHERITH : ASTRAL IDLE</span>
 				<p class="footer-motto">Ora et Labora • L'Initié au cœur du Cercle</p>
 			</div>
 		</div>
@@ -21,7 +21,7 @@
 		</div>
 
 		<div class="footer-copy">
-			<p>&copy; 2026 The Veil. Tous droits réservés. Développé avec passion alchimique.</p>
+			<p>&copy; 2026 Etherith. Tous droits réservés. Développé avec passion alchimique.</p>
 		</div>
 	</div>
 </footer>
